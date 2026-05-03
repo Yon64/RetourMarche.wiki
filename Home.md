@@ -10,6 +10,7 @@
 - [Security](Security) — Authentication, authorization, and threat preparedness
 - [Deployment](Deployment) — Docker, cloud platform, and gateway configuration
 - [Observability & Monitoring](Observability-and-Monitoring) — Logging, metrics, and alerting
+- [[Development]] - development-related notes, technology, and techniques
 
 ---
 
